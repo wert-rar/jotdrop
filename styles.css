@@ -548,7 +548,7 @@
   position: relative;
 }
 .jotdrop-card[data-color="red"]    { --kc-bg: #FAAFA8; --kc-border: #E7948C; }
-.jotdrop-card[data-color="orange"] { --kc-bg: #F39F76; --kc-border: #DC8559; }
+.jotdrop-card[data-color="orange"] { --kc-bg: #EFB699; --kc-border: #D39577; }
 .jotdrop-card[data-color="yellow"] { --kc-bg: #FFF8B8; --kc-border: #E7DC8E; }
 .jotdrop-card[data-color="green"]  { --kc-bg: #E2F6D3; --kc-border: #BCDDA5; }
 .jotdrop-card[data-color="teal"]   { --kc-bg: #B4DDD3; --kc-border: #8AC1B4; }
@@ -560,7 +560,6 @@
 
 /* Donkere modus — vergelijkbaar met Google Keep dark */
 .theme-dark .jotdrop-card[data-color="red"]    { --kc-bg: #5C2B29; --kc-border: #7A3A37; }
-.theme-dark .jotdrop-card[data-color="orange"] { --kc-bg: #614A19; --kc-border: #8A6F2C; }
 .theme-dark .jotdrop-card[data-color="yellow"] { --kc-bg: #635D19; --kc-border: #8B842B; }
 .theme-dark .jotdrop-card[data-color="green"]  { --kc-bg: #345920; --kc-border: #4F7B36; }
 .theme-dark .jotdrop-card[data-color="teal"]   { --kc-bg: #16504D; --kc-border: #26706C; }
@@ -570,7 +569,7 @@
 .theme-dark .jotdrop-card[data-color="brown"]  { --kc-bg: #442F19; --kc-border: #65472B; }
 .theme-dark .jotdrop-card[data-color="gray"]   { --kc-bg: #3C3F43; --kc-border: #585B5F; }
 
-.theme-dark .jotdrop-card[data-color]:not([data-color="default"]) {
+.theme-dark .jotdrop-card[data-color]:not([data-color="default"], [data-color="orange"]) {
   color: #ffffff;
 }
 .jotdrop-card[data-color]:not([data-color="default"]) {
@@ -1224,7 +1223,7 @@
   pointer-events: none;
 }
 .jotdrop-edit-swatch[data-color="red"]    { background: #FAAFA8; }
-.jotdrop-edit-swatch[data-color="orange"] { background: #F39F76; }
+.jotdrop-edit-swatch[data-color="orange"] { background: #EFB699; }
 .jotdrop-edit-swatch[data-color="yellow"] { background: #FFF8B8; }
 .jotdrop-edit-swatch[data-color="green"]  { background: #E2F6D3; }
 .jotdrop-edit-swatch[data-color="teal"]   { background: #B4DDD3; }
